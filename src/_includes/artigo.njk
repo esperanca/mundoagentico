@@ -1,0 +1,9 @@
+---
+layout: base.njk
+---
+<article>
+  <p class="meta">{{ tipo }}{% if tempo %} · {{ tempo }} de leitura{% endif %}</p>
+  <h1>{{ title }}</h1>
+  {{ content | safe }}
+</article>
+<p class="voltar"><a href="{{ '/' | url }}">← Voltar para o início</a></p>

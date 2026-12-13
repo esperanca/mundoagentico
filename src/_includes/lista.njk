@@ -1,0 +1,8 @@
+<ul class="lista">
+{%- for item in itens | sort(false, false, "data.order") %}
+  <li>
+    <a href="{{ item.url | url }}">{{ item.data.title }}</a>
+    <span>{{ item.data.description }}</span>
+  </li>
+{%- endfor %}
+</ul>

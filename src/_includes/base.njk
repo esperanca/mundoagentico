@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title %}{{ title }} · {% endif %}{{ site.titulo }}</title>
+  <meta name="description" content="{{ description or site.descricao }}">
+  <link rel="stylesheet" href="{{ '/css/estilo.css' | url }}">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="{{ '/' | url }}">{{ site.titulo }}</a>
+    <nav>
+      <a href="{{ '/dicas/' | url }}">Dicas</a>
+      <a href="{{ '/tutoriais/' | url }}">Tutoriais</a>
+    </nav>
+  </header>
+  <main>
+    {{ content | safe }}
+  </main>
+  <footer class="rodape">
+    <p>{{ site.titulo }}. Feito com <a href="https://www.11ty.dev/">Eleventy</a>.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,10 @@
+---
+layout: base.njk
+title: Dicas
+eleventyExcludeFromCollections: true
+tags: []
+---
+<h1>Dicas</h1>
+<p>Textos curtos, uma ideia por vez.</p>
+{% set itens = collections.dicas %}
+{% include "lista.njk" %}

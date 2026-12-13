@@ -8,11 +8,25 @@ Para quem quer sair da conversa com o chatbot e montar fluxos em que a IA execut
 
 ## Como o repositório está organizado
 
+O site usa [Eleventy](https://www.11ty.dev/) e fica todo dentro de `src/`:
+
 ```
-dicas/        textos curtos, uma ideia por arquivo
-tutoriais/    passo a passo completos, do zero ao resultado
-exemplos/     código e configurações prontos para copiar
+src/dicas/        textos curtos, uma ideia por arquivo
+src/tutoriais/    passo a passo completos, do zero ao resultado
+src/_includes/    layouts das páginas
+src/css/          estilo do site
 ```
+
+Para publicar uma dica ou um tutorial, crie um arquivo `.md` na pasta certa com `title`, `description`, `tempo` e `order` no cabeçalho.
+
+## Como rodar
+
+```bash
+npm install
+npm start
+```
+
+O site abre em `http://localhost:8080`. Para gerar a versão final em `_site/`, use `npm run build`.
 
 ## Como contribuir
 

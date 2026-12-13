@@ -1,0 +1,19 @@
+---
+layout: base.njk
+---
+<section class="abertura">
+  <h1>Seu primeiro agente começa com uma tarefa chata.</h1>
+  <p>Agentes pessoais são assistentes de IA que fazem coisas por você: leem seus e-mails, organizam a agenda, pesquisam, preenchem planilhas. Aqui você encontra dicas curtas e tutoriais passo a passo para dar os primeiros passos sem se perder no jargão.</p>
+</section>
+
+<section>
+  <h2>Dicas</h2>
+  {% set itens = collections.dicas %}
+  {% include "lista.njk" %}
+</section>
+
+<section>
+  <h2>Tutoriais</h2>
+  {% set itens = collections.tutoriais %}
+  {% include "lista.njk" %}
+</section>
