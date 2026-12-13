@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seu primeiro agente: um resumo semanal dos e-mails · Mundo Agêntico</title>
+  <meta name="description" content="Em quatro passos, monte um agente que lê suas newsletters e entrega o essencial toda segunda.">
+  <link rel="stylesheet" href="/css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="/">Mundo Agêntico</a>
+    <nav>
+      <a href="/dicas/">Dicas</a>
+      <a href="/tutoriais/">Tutoriais</a>
+    </nav>
+  </header>
+  <main>
+    <article>
+  <p class="meta">Tutorial · 10 min de leitura</p>
+  <h1>Seu primeiro agente: um resumo semanal dos e-mails</h1>
+  <p>Neste tutorial você vai criar um agente simples, que lê as newsletters da semana e devolve um resumo com o que vale a pena abrir. Não precisa programar.</p>
+<h2>O que você precisa</h2>
+<ul>
+<li>Um assistente de IA que se conecte ao seu e-mail (Claude, ChatGPT e Gemini oferecem essa opção).</li>
+<li>Uma pasta ou marcador no e-mail onde as newsletters chegam.</li>
+</ul>
+<h2>Passo 1: separe as newsletters</h2>
+<p>Crie um filtro no seu e-mail que mande todas as newsletters para um marcador chamado <code>Leituras</code>. Isso dá ao agente um lugar delimitado para olhar, e ele não precisa vasculhar a caixa inteira.</p>
+<h2>Passo 2: conecte o e-mail com permissão de leitura</h2>
+<p>Nas configurações do assistente, procure a área de conectores ou integrações e adicione sua conta de e-mail. Se houver opção, escolha apenas leitura. O agente não precisa enviar nada para fazer este trabalho.</p>
+<h2>Passo 3: escreva a instrução</h2>
+<p>Peça de um jeito específico. Um exemplo que funciona bem:</p>
+<blockquote>
+<p>Leia os e-mails com o marcador Leituras recebidos nos últimos 7 dias. Para cada um, escreva uma linha com o assunto principal. No fim, aponte os três que mais valem minha atenção e diga por quê, em uma frase cada.</p>
+</blockquote>
+<p>Note que a instrução diz onde procurar, o período, o formato da resposta e o critério de escolha. Quanto mais claro o pedido, menos o agente precisa adivinhar.</p>
+<h2>Passo 4: agende e revise</h2>
+<p>Se o seu assistente permitir tarefas agendadas, programe essa instrução para toda segunda de manhã. Se não permitir, salve o texto numa nota e cole na conversa quando quiser o resumo.</p>
+<p>Nas primeiras semanas, confira o resultado contra os e-mails originais. Ajuste a instrução quando o agente errar o tom ou deixar algo importante de fora.</p>
+<h2>E depois?</h2>
+<p>Com esse agente rodando, você já entendeu o ciclo inteiro: dar acesso, descrever o objetivo, conferir o resultado. A próxima tarefa vai ser mais fácil.</p>
+
+</article>
+<p class="voltar"><a href="/">← Voltar para o início</a></p>
+
+  </main>
+  <footer class="rodape">
+    <p>Mundo Agêntico. Feito com <a href="https://www.11ty.dev/">Eleventy</a>.</p>
+  </footer>
+</body>
+</html>
