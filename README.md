@@ -28,6 +28,10 @@ npm start
 
 O site abre em `http://localhost:8080`. Para gerar a versão final em `_site/`, use `npm run build`.
 
+## Publicação
+
+A cada push na `main`, um GitHub Action gera o site e grava o resultado na branch `deploy`. A Hostinger puxa essa branch e publica em [mundoagentico.com.br](https://mundoagentico.com.br). Não edite a `deploy` à mão: ela é refeita a cada build.
+
 ## Como contribuir
 
 Abra uma issue com a sua sugestão ou envie um pull request. Cada dica ou tutorial deve caber em um único arquivo Markdown, com título claro e exemplos reais.
