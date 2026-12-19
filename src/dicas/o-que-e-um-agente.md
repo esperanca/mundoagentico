@@ -2,6 +2,7 @@
 title: O que é um agente, afinal?
 description: A diferença entre conversar com uma IA e pedir que ela trabalhe por você.
 tempo: 3 min
+icone: ciclo
 order: 1
 ---
 

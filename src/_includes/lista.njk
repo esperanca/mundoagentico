@@ -1,8 +1,10 @@
-<ul class="lista">
+<ul class="cartoes" role="list">
 {%- for item in itens | sort(false, false, "data.order") %}
-  <li>
-    <a href="{{ item.url | url }}">{{ item.data.title }}</a>
-    <span>{{ item.data.description }}</span>
+  <li class="cartao">
+    {% if item.data.icone %}<span class="cartao-icone">{% include "icones/" + item.data.icone + ".svg" %}</span>{% endif %}
+    <h3><a href="{{ item.url | url }}">{{ item.data.title }}</a></h3>
+    <p>{{ item.data.description }}</p>
+    <p class="cartao-meta">{{ item.data.tipo }}{% if item.data.tempo %}, {{ item.data.tempo }} de leitura{% endif %}</p>
   </li>
 {%- endfor %}
 </ul>

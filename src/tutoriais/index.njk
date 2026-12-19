@@ -4,7 +4,13 @@ title: Tutoriais
 eleventyExcludeFromCollections: true
 tags: []
 ---
-<h1>Tutoriais</h1>
-<p>Passo a passo completos, do zero ao resultado.</p>
-{% set itens = collections.tutoriais %}
-{% include "lista.njk" %}
+<section class="secao secao-pagina">
+  <div class="moldura">
+    <div class="secao-cabeca">
+      <h1>Tutoriais</h1>
+      <p>Passo a passo completos, do zero ao resultado.</p>
+    </div>
+    {% set itens = collections.tutoriais %}
+    {% include "lista.njk" %}
+  </div>
+</section>

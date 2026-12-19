@@ -2,6 +2,7 @@
 title: Comece por uma tarefa chata
 description: O melhor primeiro agente resolve algo pequeno, repetitivo e fácil de conferir.
 tempo: 2 min
+icone: lista
 order: 2
 ---
 

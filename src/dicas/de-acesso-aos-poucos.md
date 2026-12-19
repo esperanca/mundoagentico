@@ -2,6 +2,7 @@
 title: Dê acesso aos poucos
 description: Permissões crescem com a confiança. Comece lendo, depois deixe escrever.
 tempo: 2 min
+icone: niveis
 order: 3
 ---
 

@@ -4,7 +4,13 @@ title: Dicas
 eleventyExcludeFromCollections: true
 tags: []
 ---
-<h1>Dicas</h1>
-<p>Textos curtos, uma ideia por vez.</p>
-{% set itens = collections.dicas %}
-{% include "lista.njk" %}
+<section class="secao secao-pagina">
+  <div class="moldura">
+    <div class="secao-cabeca">
+      <h1>Dicas</h1>
+      <p>Textos curtos, uma ideia por vez.</p>
+    </div>
+    {% set itens = collections.dicas %}
+    {% include "lista.njk" %}
+  </div>
+</section>

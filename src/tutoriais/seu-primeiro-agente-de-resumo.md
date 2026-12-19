@@ -2,6 +2,12 @@
 title: "Seu primeiro agente: um resumo semanal dos e-mails"
 description: Em quatro passos, monte um agente que lê suas newsletters e entrega o essencial toda segunda.
 tempo: 10 min
+icone: tutorial
+passos:
+  - Separe as newsletters
+  - Conecte o e-mail com permissão de leitura
+  - Escreva a instrução
+  - Agende e revise
 order: 1
 ---
 

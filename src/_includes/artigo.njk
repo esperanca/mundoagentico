@@ -1,9 +1,17 @@
 ---
 layout: base.njk
 ---
-<article>
-  <p class="meta">{{ tipo }}{% if tempo %} · {{ tempo }} de leitura{% endif %}</p>
-  <h1>{{ title }}</h1>
-  {{ content | safe }}
+<article class="artigo">
+  <header class="artigo-cabeca">
+    <p class="artigo-meta"><span class="selo selo-tipo">{{ tipo }}</span>{% if tempo %}<span>{{ tempo }} de leitura</span>{% endif %}</p>
+    <h1>{{ title }}</h1>
+    <p class="linha-fina">{{ description }}</p>
+    <p class="assinatura">Por <a href="{{ site.autorUrl }}">{{ site.autor }}</a></p>
+  </header>
+  <div class="prosa">
+    {{ content | safe }}
+  </div>
 </article>
-<p class="voltar"><a href="{{ '/' | url }}">← Voltar para o início</a></p>
+<p class="voltar">
+  {% if tipo == "Tutorial" %}<a href="{{ '/tutoriais/' | url }}">Ver todos os tutoriais</a>{% else %}<a href="{{ '/dicas/' | url }}">Ver todas as dicas</a>{% endif %}
+</p>

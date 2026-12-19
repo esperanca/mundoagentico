@@ -3,23 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if title %}{{ title }} · {% endif %}{{ site.titulo }}</title>
+  <title>{% if title %}{{ title }} | {% endif %}{{ site.titulo }}</title>
   <meta name="description" content="{{ description or site.descricao }}">
+  <meta name="author" content="{{ site.autor }}">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#081426" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="{{ '/favicon.svg' | url }}" type="image/svg+xml">
+  <link rel="preload" href="{{ '/fonts/mona-sans-latin-wght-normal.woff2' | url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/css/estilo.css' | url }}">
 </head>
-<body>
+<body class="{{ corpo or 'pagina' }}">
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
   <header class="topo">
-    <a class="marca" href="{{ '/' | url }}">{{ site.titulo }}</a>
-    <nav>
-      <a href="{{ '/dicas/' | url }}">Dicas</a>
-      <a href="{{ '/tutoriais/' | url }}">Tutoriais</a>
-    </nav>
+    <div class="moldura topo-linha">
+      <a class="marca" href="{{ '/' | url }}">{% include "marca.njk" %}<span>{{ site.titulo }}</span></a>
+      <nav aria-label="Principal">
+        <a href="{{ '/dicas/' | url }}"{% if page.url.startsWith('/dicas/') %} aria-current="page"{% endif %}>Dicas</a>
+        <a href="{{ '/tutoriais/' | url }}"{% if page.url.startsWith('/tutoriais/') %} aria-current="page"{% endif %}>Tutoriais</a>
+      </nav>
+    </div>
   </header>
-  <main>
+  <main id="conteudo">
     {{ content | safe }}
   </main>
   <footer class="rodape">
-    <p>{{ site.titulo }}. Feito com <a href="https://www.11ty.dev/">Eleventy</a>.</p>
+    <div class="moldura rodape-linha">
+      <p class="rodape-marca"><a href="{{ '/' | url }}">{{ site.titulo }}</a><br>{{ site.descricao }}</p>
+      <p>Escrito por <a href="{{ site.autorUrl }}">{{ site.autor }}</a>.</p>
+    </div>
   </footer>
 </body>
 </html>

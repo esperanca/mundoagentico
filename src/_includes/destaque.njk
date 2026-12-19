@@ -1,0 +1,15 @@
+{%- set tut = itens | sort(false, false, "data.order") | first %}
+<div class="destaque">
+  <div class="destaque-texto">
+    <h3><a href="{{ tut.url | url }}">{{ tut.data.title }}</a></h3>
+    <p>{{ tut.data.description }}</p>
+    <a class="botao botao-claro" href="{{ tut.url | url }}" aria-hidden="true" tabindex="-1">Começar o tutorial</a>
+  </div>
+  {% if tut.data.passos %}
+  <ol class="destaque-passos">
+    {%- for passo in tut.data.passos %}
+    <li>{{ passo }}</li>
+    {%- endfor %}
+  </ol>
+  {% endif %}
+</div>

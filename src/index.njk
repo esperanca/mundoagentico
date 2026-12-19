@@ -1,19 +1,63 @@
 ---
 layout: base.njk
+corpo: inicio
 ---
 <section class="abertura">
-  <h1>Seu primeiro agente começa com uma tarefa chata.</h1>
-  <p>Agentes pessoais são assistentes de IA que fazem coisas por você: leem seus e-mails, organizam a agenda, pesquisam, preenchem planilhas. Aqui você encontra dicas curtas e tutoriais passo a passo para dar os primeiros passos sem se perder no jargão.</p>
+  <div class="moldura abertura-grade">
+    <div class="abertura-texto">
+      <h1>Seu primeiro agente começa com uma tarefa chata.</h1>
+      <p class="chamada">Agentes pessoais são assistentes de IA que fazem coisas por você: leem seus e-mails, organizam a agenda, pesquisam, preenchem planilhas. Aqui você encontra dicas curtas e tutoriais passo a passo para dar os primeiros passos sem se perder no jargão.</p>
+      <div class="acoes">
+        <a class="botao botao-cheio" href="{{ '/tutoriais/seu-primeiro-agente-de-resumo/' | url }}">Montar meu primeiro agente</a>
+        <a class="botao botao-vazado" href="{{ '/dicas/' | url }}">Ler as dicas</a>
+      </div>
+    </div>
+
+    <div class="cena" role="img" aria-label="Exemplo de agente pessoal: toda segunda às 8h, com acesso só de leitura, ele lê as newsletters, resume cada uma em uma linha e aponta as três que valem sua atenção.">
+      <div class="placa" aria-hidden="true"></div>
+      <div class="agente" aria-hidden="true">
+        <div class="agente-topo">
+          <span class="agente-nome">Resumo das newsletters</span>
+          <span class="estado"><span class="estado-rodando">Trabalhando</span><span class="estado-pronto">Concluído</span></span>
+        </div>
+        <div class="agente-dados"><span class="selo">Toda segunda, 8h</span><span class="selo">Só leitura</span></div>
+        <ol class="agente-passos">
+          <li>Leu 14 e-mails do marcador Leituras</li>
+          <li>Escreveu uma linha por assunto</li>
+          <li>Apontou os 3 que valem sua atenção</li>
+        </ol>
+        <p class="agente-rodape">Pronto para você conferir</p>
+      </div>
+      <div class="acesso" aria-hidden="true">
+        <p class="acesso-titulo">Acesso</p>
+        <ul>
+          <li class="ligado"><span>Ler</span><span class="chave"></span></li>
+          <li><span>Rascunhar</span><span class="chave"></span></li>
+          <li><span>Agir</span><span class="chave"></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section>
-  <h2>Dicas</h2>
-  {% set itens = collections.dicas %}
-  {% include "lista.njk" %}
+<section class="secao">
+  <div class="moldura">
+    <div class="secao-cabeca">
+      <h2>Dicas</h2>
+      <p>Textos curtos, uma ideia por vez.</p>
+    </div>
+    {% set itens = collections.dicas %}
+    {% include "lista.njk" %}
+  </div>
 </section>
 
-<section>
-  <h2>Tutoriais</h2>
-  {% set itens = collections.tutoriais %}
-  {% include "lista.njk" %}
+<section class="secao secao-escura">
+  <div class="moldura">
+    <div class="secao-cabeca">
+      <h2>Tutoriais</h2>
+      <p>Passo a passo completos, do zero ao resultado.</p>
+    </div>
+    {% set itens = collections.tutoriais %}
+    {% include "destaque.njk" %}
+  </div>
 </section>
