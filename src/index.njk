@@ -26,7 +26,7 @@ corpo: inicio
           <img class="avatar" src="{{ '/img/tio-prompt.jpg' | url }}" alt="" width="40" height="40">
           <span class="resposta-quem"><strong>Tio Prompt</strong><span>responde</span></span>
         </div>
-        <p class="resposta-texto">{{ destaque.resposta }}</p>
+        <p class="resposta-texto">{{ destaque.resposta | first }}</p>
       </div>
       <div class="mini-boletim" aria-hidden="true">
         <p class="mini-boletim-rotulo">{{ ultimo.data.formato }}, {{ ultimo.data.dataTexto | replace("/2026", "") }}</p>
@@ -63,15 +63,26 @@ corpo: inicio
       <img class="tio-foto" src="{{ '/img/tio-prompt.jpg' | url }}" alt="Tio Prompt: um boneco de pelúcia marrom, de óculos pretos e camisa branca." width="96" height="96" loading="lazy">
       <div>
         <h2 id="titulo-perguntas">O Tio Prompt responde</h2>
-        <p>Perguntas reais de quem está começando. A resposta curta fica aqui, a completa está no Threads. Tem uma dúvida? <a href="{{ site.threads }}" rel="noopener">Manda por DM</a>.</p>
+        <p>Perguntas que chegaram nos comentários do Threads, com as respostas do jeito que ele deu. Tem uma dúvida? <a href="{{ site.threads }}" rel="noopener">Manda por DM</a>.</p>
       </div>
     </div>
     <ul class="perguntas" role="list">
       {%- for p in perguntas %}
       <li class="pergunta">
         <h3>{{ p.pergunta }}</h3>
-        <p class="pergunta-resposta"><img class="avatar avatar-pequeno" src="{{ '/img/tio-prompt.jpg' | url }}" alt="" width="28" height="28" loading="lazy"><span>{{ p.resposta }}</span></p>
-        <p class="pergunta-rodape"><time datetime="{{ p.data }}">{{ p.dataTexto }}</time><a href="{{ p.url }}" rel="noopener">Resposta completa no Threads {% include "externo.njk" %}</a></p>
+        <div class="pergunta-resposta">
+          <img class="avatar avatar-pequeno" src="{{ '/img/tio-prompt.jpg' | url }}" alt="" width="28" height="28" loading="lazy">
+          <div>{% for par in p.resposta %}<p>{{ par }}</p>{% endfor %}</div>
+        </div>
+        {% if p.conversa %}
+        <dl class="conversa">
+          {%- for c in p.conversa %}
+          <dt>{{ c.pergunta }}</dt>
+          <dd>{{ c.resposta }}</dd>
+          {%- endfor %}
+        </dl>
+        {% endif %}
+        <p class="pergunta-rodape"><time datetime="{{ p.data }}">{{ p.dataTexto }}</time><a href="{{ p.url }}" rel="noopener">Ver no Threads {% include "externo.njk" %}</a></p>
       </li>
       {%- endfor %}
     </ul>

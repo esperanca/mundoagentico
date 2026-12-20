@@ -191,7 +191,7 @@ a:hover { text-decoration-thickness: 2px; }
 .resposta-quem { display: flex; flex-direction: column; line-height: 1.3; font-size: 0.8125rem; color: #66768c; }
 .resposta-quem strong { color: #0a1b33; font-weight: 650; font-size: 0.9375rem; }
 .resposta-pergunta { margin: 0 0 1rem; padding-bottom: 0.9rem; border-bottom: 1px solid #e2e8f0; color: #0a1b33; font-weight: 650; font-size: 1.1875rem; letter-spacing: -0.015em; line-height: 1.25; }
-.resposta-texto { margin: 0; }
+.resposta-texto { margin: 0; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
 .selo {
   display: inline-block; font-size: 0.8125rem; font-weight: 560; line-height: 1.5;
   padding: 0.1rem 0.55rem; border-radius: 6px;
@@ -259,8 +259,9 @@ a:hover { text-decoration-thickness: 2px; }
 .secao-cabeca-tio h2 { margin-bottom: 0.35rem; }
 .tio-foto { flex: none; width: 5rem; height: 5rem; border-radius: 22px; object-fit: cover; background: #f1f4f9; box-shadow: var(--sombra); }
 @media (min-width: 48rem) { .tio-foto { width: 6rem; height: 6rem; border-radius: 26px; } }
-.perguntas { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
-@media (min-width: 48rem) { .perguntas { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; } }
+.perguntas { list-style: none; margin: 0; padding: 0; }
+.perguntas > li { break-inside: avoid; margin-bottom: 1.25rem; }
+@media (min-width: 60rem) { .perguntas { columns: 2; column-gap: 1.25rem; } }
 .pergunta {
   display: flex; flex-direction: column; gap: 0.9rem;
   padding: 1.4rem 1.4rem 1.2rem; border-radius: var(--raio);
@@ -268,6 +269,12 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .pergunta h3 { margin: 0; font-size: 1.25rem; line-height: 1.3; }
 .pergunta-resposta { display: flex; align-items: flex-start; gap: 0.75rem; margin: 0; }
+.pergunta-resposta p { margin: 0 0 0.6rem; }
+.pergunta-resposta p:last-child { margin-bottom: 0; }
+.conversa { margin: 0; padding: 0.9rem 1rem; border-radius: 10px; background: var(--nevoa); font-size: 0.9375rem; }
+.conversa dt { font-weight: 650; color: var(--noite); }
+.conversa dd { margin: 0.15rem 0 0.75rem; }
+.conversa dd:last-child { margin-bottom: 0; }
 .avatar-pequeno { width: 1.75rem; height: 1.75rem; margin-top: 0.1rem; box-shadow: 0 0 0 1.5px var(--fundo), 0 0 0 2.5px var(--linha); }
 .pergunta-rodape {
   display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem 1rem;
@@ -314,6 +321,22 @@ a:hover { text-decoration-thickness: 2px; }
 .artigo-cabeca .botao { margin-top: 0.5rem; }
 .artigo-cabeca:last-child { border-bottom: 0; margin-bottom: 0; }
 .botao-icone { gap: 0.45rem; }
+
+/* fio do Threads: um bloco por post */
+.prosa-fio ol { list-style: none; padding: 0; margin: 0 0 1.5rem; counter-reset: post; display: grid; gap: 0.75rem; }
+.prosa-fio ol > li {
+  counter-increment: post; position: relative; margin: 0;
+  padding: 1rem 1.1rem 1rem 3.4rem; border-radius: var(--raio);
+  background: var(--nevoa); box-shadow: inset 0 0 0 1px var(--linha);
+}
+.prosa-fio ol > li::before {
+  content: counter(post); position: absolute; left: 1rem; top: 1.05rem;
+  display: grid; place-items: center; width: 1.6rem; height: 1.6rem; border-radius: 50%;
+  background: var(--fundo); box-shadow: inset 0 0 0 1px var(--linha);
+  font-size: 0.8125rem; font-weight: 650; color: var(--noite);
+}
+.prosa-fio ol > li p { margin: 0 0 0.75rem; }
+.prosa-fio ol > li p:last-child { margin-bottom: 0; }
 
 /* ---------- Rodapé ---------- */
 .rodape { margin-top: 5rem; border-top: 1px solid var(--linha); font-size: 0.9375rem; color: var(--suave); }

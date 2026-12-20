@@ -9,7 +9,7 @@ layout: base.njk
     {% if not (content | trim) %}<a class="botao botao-cheio botao-icone" href="{{ threads }}" rel="noopener">Ver no Threads {% include "externo.njk" %}</a>{% endif %}
   </header>
   {% if content | trim %}
-  <div class="prosa">
+  <div class="prosa{% if fio %} prosa-fio{% endif %}">
     {{ content | safe }}
   </div>
   <p><a class="botao botao-cheio botao-icone" href="{{ threads }}" rel="noopener">Ver no Threads {% include "externo.njk" %}</a></p>

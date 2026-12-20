@@ -1,44 +1,85 @@
 [
   {
-    "pergunta": "Hermes vale a pena?",
-    "resposta": "Depende do que pesa pra você: independência de modelo, modelo local pras rotinas e transparência nas decisões. Na resposta completa eu falo de fallback, nuvem + local e assinatura x API.",
-    "data": "2026-12-16",
+    "pergunta": "O Hermes é bom mesmo?",
+    "data": "2026-12-13",
     "dataTexto": "13 a 16/12/2026",
-    "url": "https://www.threads.com/@mundoagentico/post/Dg5g6ximxzR"
+    "url": "https://www.threads.com/@mundoagentico/post/Dg5g6ximxzR",
+    "resposta": [
+      "Muito bom! O que mais gosto dele: você fica independente em relação aos modelos (pode escolher até um modelo local) e tem transparência absoluta do que está sendo usado como informação para as decisões. Acho também que ele aprendeu mais rapidamente sobre minhas preferências."
+    ],
+    "conversa": [
+      {
+        "pergunta": "Dá pra usar os modelos na assinatura ou é via API?",
+        "resposta": "Assinatura funciona também: OpenAI e Claude."
+      },
+      {
+        "pergunta": "Qual modelo local você testou no Hermes, e pra que tipo de tarefa funcionou melhor?",
+        "resposta": "Eu uso um Gemma 4 E4B instruct. Funciona bem para o básico das rotinas do agente + texto. Para programar ainda não achei modelo local tão bom (meu parâmetro é o Haiku 5.5)."
+      },
+      {
+        "pergunta": "Você roda o Gemma em qual máquina?",
+        "resposta": "É um M4 Pro com 16 GB."
+      },
+      {
+        "pergunta": "Roda tudo local ou usa a nuvem pra alguma parte?",
+        "resposta": "Uso nuvem também. O Hermes tem fallback models, cada agente pode usar um modelo específico… é bem customizável."
+      }
+    ]
   },
   {
-    "pergunta": "Qual a diferença entre agente e assistente generativo?",
-    "resposta": "O assistente resolve uma tarefa pontual. O agente persegue um objetivo ao longo do tempo. Expliquei com uma viagem pra Bahia no Carnaval.",
+    "pergunta": "Faz sentido usar um agente pra tarefas que um assistente de IA generativa já faz?",
     "data": "2026-12-08",
     "dataTexto": "08/12/2026",
-    "url": "https://www.threads.com/@mundoagentico/post/DgrrJNUG2MR"
+    "url": "https://www.threads.com/@mundoagentico/post/DgrrJNUG2MR",
+    "resposta": [
+      "Depende, né? Acho que aqui a diferença é tempo. Um assistente faz até melhor quando é uma tarefa em que você dá o comando e espera o final (um vídeo, por exemplo).",
+      "Mas, se for algo como um objetivo (por exemplo, quero ir para a Bahia no Carnaval), ele vai ser mais útil, porque mantém a informação consistente, te lembra de continuar ou responder coisas e pode agir em seu nome (passagem, reservas)."
+    ]
   },
   {
-    "pergunta": "Dá pra usar o Muse no WhatsApp com clientes?",
-    "resposta": "Antes de negociar com cliente pelo WhatsApp, vale saber se o Muse está rodando na nuvem ou no navegador. Separei os dois casos.",
-    "data": "2026-12-08",
-    "dataTexto": "08/12/2026",
-    "url": "https://www.threads.com/@mundoagentico/post/DgrpyYVm2UE"
-  },
-  {
-    "pergunta": "Onde o agente expõe meus dados, e quando é melhor não usar IA?",
-    "resposta": "Falei dos limites do agente, dos riscos pra sua privacidade e de quando é melhor deixar a IA de lado.",
-    "data": "2026-12-08",
-    "dataTexto": "08/12/2026",
-    "url": "https://www.threads.com/@mundoagentico/post/Dgrn5kyG_yF"
-  },
-  {
-    "pergunta": "Muse, Hermes ou Dots: qual usar?",
-    "resposta": "Comparei os três na prática e contei pra quem o Muse vale a pena.",
+    "pergunta": "Sou desenvolvedor e não vi muita utilidade no Muse. O que dá pra fazer de útil com ele?",
     "data": "2026-12-07",
     "dataTexto": "07/12/2026",
-    "url": "https://www.threads.com/@mundoagentico/post/Dgp6Do4G4jo"
+    "url": "https://www.threads.com/@mundoagentico/post/Dgp6Do4G4jo",
+    "resposta": [
+      "Como você é desenvolvedor, nada do que você faz no GPT, no Gemini ou no Claude vai ser melhor. Mas ele ganha (e muito) em uma coisa: te dar acesso às informações do Instagram e do Threads, o que cola com seu trabalho em marketing.",
+      "Talvez a pergunta para você seja: em que você gostaria de ganhar tempo e não conseguiu com as ferramentas que usa hoje?"
+    ]
   },
   {
-    "pergunta": "O que fazer com o Muse conectado ao Instagram?",
-    "resposta": "Três coisas pra fazer com o Muse conectado ao Instagram e como gastar os tokens bem desde o começo.",
+    "pergunta": "E esse tal de Muse? Considerações?",
+    "data": "2026-12-07",
+    "dataTexto": "07/12/2026",
+    "url": "https://www.threads.com/@mundoagentico/post/Dgp6K0Im2a1",
+    "resposta": [
+      "Estou achando interessante, e comparando todos os dias com o Hermes e o Dots. No meu perfil dou dicas de uso. O que você gostaria de fazer melhor?"
+    ]
+  },
+  {
+    "pergunta": "O que o Muse faz que as outras IAs não fazem?",
     "data": "2026-12-06",
     "dataTexto": "06/12/2026",
-    "url": "https://www.threads.com/@mundoagentico/post/DgoT6Pqm0ui"
+    "url": "https://www.threads.com/@mundoagentico/post/DgoHUj4G9L9",
+    "resposta": [
+      "A integração com o WhatsApp e a facilidade para criar conteúdo no Instagram e no Threads são bons diferenciais. A comparação mais justa seria com o Dots ou o Grokbot."
+    ]
+  },
+  {
+    "pergunta": "Como faz pra resgatar os tokens?",
+    "data": "2026-12-06",
+    "dataTexto": "06/12/2026",
+    "url": "https://www.threads.com/@mundoagentico/post/DgoRWL-m7lj",
+    "resposta": [
+      "Você vai em Configurações > Resgatar código."
+    ]
+  },
+  {
+    "pergunta": "Conectei o Instagram ao Muse. O que dá pra fazer com ele sem desperdiçar tokens?",
+    "data": "2026-12-06",
+    "dataTexto": "06/12/2026",
+    "url": "https://www.threads.com/@mundoagentico/post/DgoT6Pqm0ui",
+    "resposta": [
+      "Segue o fio com três coisas legais que você pode fazer com seu Muse e uma conta do Instagram conectada."
+    ]
   }
 ]
