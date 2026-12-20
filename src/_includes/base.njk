@@ -3,10 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if title %}{{ title }} | {{ site.titulo }}{% else %}{{ site.titulo }} | Agentes pessoais em português, sem hype{% endif %}</title>
-  <meta name="description" content="{{ description or site.descricao }}">
-  <meta name="author" content="{{ site.autor }}">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <title>{% if title %}{{ title }} | {{ site.titulo }}{% else %}{{ site.titulo }}{% endif %}</title>
+  <meta name="description" content="{{ resumo or site.descricao }}">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#081426" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="{{ '/favicon.svg' | url }}" type="image/svg+xml">
   <link rel="preload" href="{{ '/fonts/mona-sans-latin-wght-normal.woff2' | url }}" as="font" type="font/woff2" crossorigin>
@@ -18,9 +17,8 @@
     <div class="moldura topo-linha">
       <a class="marca" href="{{ '/' | url }}">{% include "marca.njk" %}<span>{{ site.titulo }}</span></a>
       <nav aria-label="Principal">
-        <a href="{{ '/' | url }}#boletim">Boletim</a>
-        <a href="{{ '/' | url }}#duvidas">Dúvidas</a>
-        <a class="nav-extra" href="{{ '/' | url }}#quem">Sobre</a>
+        <a href="{{ '/' | url }}#posts">Posts</a>
+        <a href="{{ '/' | url }}#perguntas">Perguntas</a>
       </nav>
     </div>
   </header>
@@ -29,7 +27,7 @@
   </main>
   <footer class="rodape">
     <div class="moldura rodape-linha">
-      <p class="rodape-marca"><a href="{{ '/' | url }}">{{ site.titulo }}</a>, de <a href="{{ site.autorUrl }}">{{ site.autor }}</a>.<br>Agentes pessoais em português, sem hype.</p>
+      <p class="rodape-marca">Mundo Agêntico é operado por <a href="{{ site.autorUrl }}">{{ site.autor }}</a>.</p>
       <p class="rodape-redes"><a href="{{ site.threads }}" rel="noopener">Threads</a> <a href="{{ site.instagram }}" rel="noopener">Instagram</a></p>
     </div>
   </footer>

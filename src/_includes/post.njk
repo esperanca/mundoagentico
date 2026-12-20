@@ -1,0 +1,22 @@
+---
+layout: base.njk
+---
+<article class="artigo">
+  <header class="artigo-cabeca">
+    <p class="artigo-meta"><span class="selo selo-tipo">{{ formato }}</span><time datetime="{{ page.date | dataIso }}">{{ dataTexto }}</time></p>
+    <h1>{{ title }}</h1>
+    <p class="linha-fina">{{ resumo }}</p>
+    {% if topicos %}
+    <ul class="topicos">
+      {%- for t in topicos %}<li>{{ t }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+    <a class="botao botao-cheio botao-icone" href="{{ threads }}" rel="noopener">Ver no Threads {% include "externo.njk" %}</a>
+  </header>
+  {% if content | trim %}
+  <div class="prosa">
+    {{ content | safe }}
+  </div>
+  {% endif %}
+</article>
+<p class="voltar"><a href="{{ '/' | url }}#posts">Ver todos os posts</a></p>

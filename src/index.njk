@@ -2,99 +2,78 @@
 layout: base.njk
 corpo: inicio
 ---
-{%- set boletim = posts.boletins | first -%}
-{%- set fio = posts.fios | first -%}
-<section class="abertura">
+{%- set listaPosts = collections.posts | reverse -%}
+{%- set ultimo = listaPosts | first -%}
+{%- set destaque = perguntas | first -%}
+
+{# 1. Apresentação #}
+<section class="abertura" aria-labelledby="titulo-abertura">
   <div class="moldura abertura-grade">
     <div class="abertura-texto">
-      <h1>Agentes pessoais em português, sem hype.</h1>
-      <p class="chamada">O Mundo Agêntico acompanha o que brasileiros estão fazendo com agentes pessoais como Muse, Dots e Hermes. E responde às dúvidas de quem está começando: tokens, privacidade, qual agente usar para quê. Toda semana sai um boletim do que mudou.</p>
+      <h1 id="titulo-abertura">Agentes pessoais em português, sem hype.</h1>
+      <p class="chamada">O Mundo Agêntico acompanha o que brasileiros estão fazendo com agentes pessoais como Muse, Dots e Hermes. E responde às dúvidas de quem está começando: tokens, privacidade, qual agente usar para quê.</p>
       <div class="acoes">
-        <a class="botao botao-cheio" href="#boletim">Ver o boletim da semana</a>
-        <a class="botao botao-vazado" href="{{ site.threads }}" rel="noopener">Seguir no Threads</a>
+        <a class="botao botao-cheio" href="#posts">Ver os posts</a>
+        <a class="botao botao-vazado" href="#perguntas">Ver as respostas</a>
       </div>
     </div>
 
-    <div class="cena" role="img" aria-label="Exemplo do conteúdo do perfil: o Tio Prompt responde à dúvida de quem desconectou o e-mail e viu o Muse continuar sabendo das coisas, e o boletim da semana chama atenção para a Semana do Muse.">
+    <div class="cena" role="img" aria-label="O Tio Prompt responde à pergunta {{ destaque.pergunta }}, e ao lado aparece o post mais recente, {{ ultimo.data.title }}.">
       <div class="placa" aria-hidden="true"></div>
       <div class="resposta" aria-hidden="true">
+        <p class="resposta-pergunta">{{ destaque.pergunta }}</p>
         <div class="resposta-topo">
           <img class="avatar" src="{{ '/img/tio-prompt.jpg' | url }}" alt="" width="40" height="40">
-          <span class="resposta-quem"><strong>Tio Prompt</strong><span>Dúvida real, {{ fio.dataTexto | replace("/2026", "") }}</span></span>
+          <span class="resposta-quem"><strong>Tio Prompt</strong><span>responde</span></span>
         </div>
-        <p class="resposta-titulo">{{ fio.titulo }}</p>
-        <p class="resposta-texto">{{ fio.resumo }}</p>
-        <div class="resposta-rodape"><span class="selo">{{ fio.detalhe }}</span><span class="selo">Privacidade</span></div>
+        <p class="resposta-texto">{{ destaque.resposta }}</p>
       </div>
       <div class="mini-boletim" aria-hidden="true">
-        <p class="mini-boletim-rotulo">Boletim, {{ boletim.dataTexto | replace("/2026", "") }}</p>
-        <p class="mini-boletim-titulo">{{ boletim.titulo }}</p>
+        <p class="mini-boletim-rotulo">{{ ultimo.data.formato }}, {{ ultimo.data.dataTexto | replace("/2026", "") }}</p>
+        <p class="mini-boletim-titulo">{{ ultimo.data.title }}</p>
+        {% if ultimo.data.topicos %}
         <ul>
-          {%- for t in boletim.topicos %}<li>{{ t }}</li>{% endfor %}
+          {%- for t in ultimo.data.topicos %}<li>{{ t }}</li>{% endfor %}
         </ul>
+        {% endif %}
       </div>
     </div>
   </div>
 </section>
 
-<section class="secao secao-escura" id="boletim">
+{# 2. Posts #}
+<section class="secao" id="posts" aria-labelledby="titulo-posts">
   <div class="moldura">
     <div class="secao-cabeca">
-      <h2>Boletim da semana</h2>
-      <p>Toda semana, um resumo do que mudou para quem usa agente pessoal.</p>
-    </div>
-    <div class="destaque">
-      <div class="destaque-texto">
-        <p class="destaque-meta"><time datetime="{{ boletim.data }}">{{ boletim.dataTexto }}</time><span>{{ boletim.formato }}</span></p>
-        <h3><a href="{{ boletim.url }}" rel="noopener">{{ boletim.titulo }}</a></h3>
-        <p>{{ boletim.resumo }}</p>
-        <a class="botao botao-claro" href="{{ boletim.url }}" rel="noopener" aria-hidden="true" tabindex="-1">Assistir no Threads {% include "externo.njk" %}</a>
-      </div>
-      <ul class="destaque-topicos">
-        {%- for t in boletim.topicos %}
-        <li>{{ t }}</li>
-        {%- endfor %}
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="secao" id="duvidas">
-  <div class="moldura">
-    <div class="secao-cabeca">
-      <h2>Dúvidas respondidas</h2>
-      <p>Perguntas reais de quem está começando, respondidas sem rodeio. Cada resposta diz o limite e o risco em voz alta.</p>
+      <h2 id="titulo-posts">Posts</h2>
+      <p>Boletins e fios sobre o que muda nos agentes pessoais.</p>
     </div>
     <ul class="cartoes" role="list">
-      {%- for post in posts.duvidas %}
+      {%- for post in listaPosts %}
       {% include "cartao-post.njk" %}
       {%- endfor %}
     </ul>
   </div>
 </section>
 
-<section class="secao secao-nevoa" id="explicacoes">
+{# 3. O Tio Prompt responde #}
+<section class="secao secao-nevoa" id="perguntas" aria-labelledby="titulo-perguntas">
   <div class="moldura">
-    <div class="secao-cabeca">
-      <h2>Explicações em fio</h2>
-      <p>Quando a resposta pede mais espaço, ela vira um fio.</p>
+    <div class="secao-cabeca secao-cabeca-tio">
+      <img class="tio-foto" src="{{ '/img/tio-prompt.jpg' | url }}" alt="Tio Prompt: um boneco de pelúcia marrom, de óculos pretos e camisa branca." width="96" height="96" loading="lazy">
+      <div>
+        <h2 id="titulo-perguntas">O Tio Prompt responde</h2>
+        <p>Perguntas reais de quem está começando, respondidas sem rodeio.</p>
+      </div>
     </div>
-    <ul class="cartoes cartoes-dois" role="list">
-      {%- for post in posts.fios %}
-      {% include "cartao-post.njk" %}
+    <ul class="perguntas" role="list">
+      {%- for p in perguntas %}
+      <li class="pergunta">
+        <h3>{{ p.pergunta }}</h3>
+        <p class="pergunta-resposta"><img class="avatar avatar-pequeno" src="{{ '/img/tio-prompt.jpg' | url }}" alt="" width="28" height="28" loading="lazy"><span>{{ p.resposta }}</span></p>
+        <p class="pergunta-rodape"><time datetime="{{ p.data }}">{{ p.dataTexto }}</time><a href="{{ p.url }}" rel="noopener">Resposta completa no Threads {% include "externo.njk" %}</a></p>
+      </li>
       {%- endfor %}
     </ul>
-  </div>
-</section>
-
-<section class="secao" id="quem">
-  <div class="moldura quem">
-    <img class="quem-foto" src="{{ '/img/tio-prompt.jpg' | url }}" alt="Tio Prompt: um boneco de pelúcia marrom, de óculos pretos e camisa branca com uma caneta no bolso." width="240" height="240" loading="lazy">
-    <div class="quem-texto">
-      <h2>Quem apresenta</h2>
-      <p>O Tio Prompt conduz o perfil. Atrás dele tem uma pessoa real: <a href="{{ site.autorUrl }}">{{ site.autor }}</a>.</p>
-      <p>O combinado com quem lê é uso prático, linguagem simples e pessoa real atrás da conta. Segurança e privacidade entram como critério em toda resposta.</p>
-      <p><a class="link-forte" href="{{ posts.apresentacao.url }}" rel="noopener">Ler a apresentação no Threads {% include "externo.njk" %}</a></p>
-    </div>
   </div>
 </section>

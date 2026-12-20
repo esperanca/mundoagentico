@@ -1,6 +1,6 @@
 <li class="cartao">
-  <p class="cartao-meta"><time datetime="{{ post.data }}">{{ post.dataTexto }}</time>{% if post.detalhe %}<span class="selo">{{ post.detalhe }}</span>{% endif %}</p>
-  <h3><a href="{{ post.url }}" rel="noopener">{{ post.titulo }}</a></h3>
-  <p>{{ post.resumo }}</p>
-  <p class="cartao-acao" aria-hidden="true">Ver no Threads {% include "externo.njk" %}</p>
+  <p class="cartao-meta"><time datetime="{{ post.date | dataIso }}">{{ post.data.dataTexto }}</time><span class="selo">{{ post.data.formato }}</span></p>
+  <h3><a href="{{ post.url | url }}">{{ post.data.title }}</a></h3>
+  <p>{{ post.data.resumo }}</p>
+  <p class="cartao-acao" aria-hidden="true">Ler o post</p>
 </li>
