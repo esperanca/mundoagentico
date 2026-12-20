@@ -1,0 +1,81 @@
+{
+  "fonte": "Proposta de valor do @mundoagentico, leitura do perfil em 19/12/2026",
+  "boletins": [
+    {
+      "data": "2026-12-19",
+      "dataTexto": "19/12/2026",
+      "formato": "Vídeo",
+      "titulo": "Semana do Muse",
+      "resumo": "Reclamações no WhatsApp, Pokémon raro de Natal e delegar sem instalar o app. O boletim resume o que mudou na semana para quem usa agente pessoal.",
+      "topicos": ["Reclamações no WhatsApp", "Pokémon raro de Natal", "Delegar sem instalar o app"],
+      "url": "https://www.threads.com/@mundoagentico/post/DhIIcVQkxVR"
+    }
+  ],
+  "duvidas": [
+    {
+      "data": "2026-12-16",
+      "dataTexto": "13 a 16/12/2026",
+      "titulo": "Hermes vale a pena?",
+      "resumo": "Independência de modelo, modelo local para rotinas e transparência das informações nas decisões. A resposta passa por fallback, nuvem + local e assinatura x API.",
+      "url": "https://www.threads.com/@mundoagentico/post/Dg5g6ximxzR"
+    },
+    {
+      "data": "2026-12-08",
+      "dataTexto": "08/12/2026",
+      "titulo": "Agente x assistente generativo",
+      "resumo": "Tarefa pontual de um lado, objetivo ao longo do tempo do outro. O exemplo é uma viagem à Bahia no Carnaval.",
+      "url": "https://www.threads.com/@mundoagentico/post/DgrrJNUG2MR"
+    },
+    {
+      "data": "2026-12-08",
+      "dataTexto": "08/12/2026",
+      "titulo": "Muse no WhatsApp com clientes",
+      "resumo": "Negociar com clientes pelo WhatsApp levanta a pergunta prática: o Muse roda na nuvem ou no navegador? A resposta separa os dois cenários.",
+      "url": "https://www.threads.com/@mundoagentico/post/DgrpyYVm2UE"
+    },
+    {
+      "data": "2026-12-08",
+      "dataTexto": "08/12/2026",
+      "titulo": "Limites, privacidade e desuso da IA",
+      "resumo": "Onde o agente ajuda, onde ele expõe dados e quando vale não usar IA. Limite dito em voz alta, sem rodeio.",
+      "url": "https://www.threads.com/@mundoagentico/post/Dgrn5kyG_yF"
+    },
+    {
+      "data": "2026-12-07",
+      "dataTexto": "07/12/2026",
+      "titulo": "Muse, Hermes e Dots lado a lado",
+      "resumo": "Comparação prática dos três agentes e para quem o Muse vale a pena. Critério de uso real, não de propaganda.",
+      "url": "https://www.threads.com/@mundoagentico/post/Dgp6Do4G4jo"
+    },
+    {
+      "data": "2026-12-06",
+      "dataTexto": "06/12/2026",
+      "titulo": "Muse conectado ao Instagram",
+      "resumo": "Três coisas para fazer com o Muse conectado ao Instagram e como gastar os tokens bem desde o começo.",
+      "url": "https://www.threads.com/@mundoagentico/post/DgoT6Pqm0ui"
+    }
+  ],
+  "fios": [
+    {
+      "data": "2026-12-12",
+      "dataTexto": "12/12/2026",
+      "detalhe": "Fio com 5 posts",
+      "titulo": "Desconectou o e-mail e ele continuou sabendo",
+      "resumo": "Desconectar a conta não apaga a memória já salva pelo Muse. O fio explica por que isso acontece e como resolver.",
+      "url": "https://www.threads.com/@mundoagentico/post/Dg2kMaoCW_f"
+    },
+    {
+      "data": "2026-12-07",
+      "dataTexto": "07/12/2026",
+      "titulo": "Tokens do Muse, sem mistério",
+      "resumo": "Bilhões de créditos de convite, limite semanal e créditos que não expiram. O fio organiza o que conta, o que zera e o que fica.",
+      "url": "https://www.threads.com/@mundoagentico/post/Dgpys2Jm5VM"
+    }
+  ],
+  "apresentacao": {
+    "data": "2026-12-06",
+    "titulo": "Quem é o Tio Prompt",
+    "resumo": "A apresentação de quem conduz o perfil e do combinado com quem lê: uso prático, linguagem simples e pessoa real atrás da conta.",
+    "url": "https://www.threads.com/@mundoagentico/post/DgoG-KIm6q4"
+  }
+}

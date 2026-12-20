@@ -1,0 +1,5 @@
+# Páginas da primeira versão do site levam para o início.
+RedirectMatch 301 ^/(dicas|tutoriais)(/.*)?$ /
+
+# A pasta .git do deploy não deve ser servida.
+RedirectMatch 404 /\.git

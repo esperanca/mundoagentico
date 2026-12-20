@@ -2,62 +2,99 @@
 layout: base.njk
 corpo: inicio
 ---
+{%- set boletim = posts.boletins | first -%}
+{%- set fio = posts.fios | first -%}
 <section class="abertura">
   <div class="moldura abertura-grade">
     <div class="abertura-texto">
-      <h1>Seu primeiro agente começa com uma tarefa chata.</h1>
-      <p class="chamada">Agentes pessoais são assistentes de IA que fazem coisas por você: leem seus e-mails, organizam a agenda, pesquisam, preenchem planilhas. Aqui você encontra dicas curtas e tutoriais passo a passo para dar os primeiros passos sem se perder no jargão.</p>
+      <h1>Agentes pessoais em português, sem hype.</h1>
+      <p class="chamada">O Mundo Agêntico acompanha o que brasileiros estão fazendo com agentes pessoais como Muse, Dots e Hermes. E responde às dúvidas de quem está começando: tokens, privacidade, qual agente usar para quê. Toda semana sai um boletim do que mudou.</p>
       <div class="acoes">
-        <a class="botao botao-cheio" href="{{ '/tutoriais/seu-primeiro-agente-de-resumo/' | url }}">Montar meu primeiro agente</a>
-        <a class="botao botao-vazado" href="{{ '/dicas/' | url }}">Ler as dicas</a>
+        <a class="botao botao-cheio" href="#boletim">Ver o boletim da semana</a>
+        <a class="botao botao-vazado" href="{{ site.threads }}" rel="noopener">Seguir no Threads</a>
       </div>
     </div>
 
-    <div class="cena" role="img" aria-label="Exemplo de agente pessoal: toda segunda às 8h, com acesso só de leitura, ele lê as newsletters, resume cada uma em uma linha e aponta as três que valem sua atenção.">
+    <div class="cena" role="img" aria-label="Exemplo do conteúdo do perfil: o Tio Prompt responde à dúvida de quem desconectou o e-mail e viu o Muse continuar sabendo das coisas, e o boletim da semana chama atenção para a Semana do Muse.">
       <div class="placa" aria-hidden="true"></div>
-      <div class="agente" aria-hidden="true">
-        <div class="agente-topo">
-          <span class="agente-nome">Resumo das newsletters</span>
-          <span class="estado"><span class="estado-rodando">Trabalhando</span><span class="estado-pronto">Concluído</span></span>
+      <div class="resposta" aria-hidden="true">
+        <div class="resposta-topo">
+          <img class="avatar" src="{{ '/img/tio-prompt.jpg' | url }}" alt="" width="40" height="40">
+          <span class="resposta-quem"><strong>Tio Prompt</strong><span>Dúvida real, {{ fio.dataTexto | replace("/2026", "") }}</span></span>
         </div>
-        <div class="agente-dados"><span class="selo">Toda segunda, 8h</span><span class="selo">Só leitura</span></div>
-        <ol class="agente-passos">
-          <li>Leu 14 e-mails do marcador Leituras</li>
-          <li>Escreveu uma linha por assunto</li>
-          <li>Apontou os 3 que valem sua atenção</li>
-        </ol>
-        <p class="agente-rodape">Pronto para você conferir</p>
+        <p class="resposta-titulo">{{ fio.titulo }}</p>
+        <p class="resposta-texto">{{ fio.resumo }}</p>
+        <div class="resposta-rodape"><span class="selo">{{ fio.detalhe }}</span><span class="selo">Privacidade</span></div>
       </div>
-      <div class="acesso" aria-hidden="true">
-        <p class="acesso-titulo">Acesso</p>
+      <div class="mini-boletim" aria-hidden="true">
+        <p class="mini-boletim-rotulo">Boletim, {{ boletim.dataTexto | replace("/2026", "") }}</p>
+        <p class="mini-boletim-titulo">{{ boletim.titulo }}</p>
         <ul>
-          <li class="ligado"><span>Ler</span><span class="chave"></span></li>
-          <li><span>Rascunhar</span><span class="chave"></span></li>
-          <li><span>Agir</span><span class="chave"></span></li>
+          {%- for t in boletim.topicos %}<li>{{ t }}</li>{% endfor %}
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<section class="secao">
+<section class="secao secao-escura" id="boletim">
   <div class="moldura">
     <div class="secao-cabeca">
-      <h2>Dicas</h2>
-      <p>Textos curtos, uma ideia por vez.</p>
+      <h2>Boletim da semana</h2>
+      <p>Toda semana, um resumo do que mudou para quem usa agente pessoal.</p>
     </div>
-    {% set itens = collections.dicas %}
-    {% include "lista.njk" %}
+    <div class="destaque">
+      <div class="destaque-texto">
+        <p class="destaque-meta"><time datetime="{{ boletim.data }}">{{ boletim.dataTexto }}</time><span>{{ boletim.formato }}</span></p>
+        <h3><a href="{{ boletim.url }}" rel="noopener">{{ boletim.titulo }}</a></h3>
+        <p>{{ boletim.resumo }}</p>
+        <a class="botao botao-claro" href="{{ boletim.url }}" rel="noopener" aria-hidden="true" tabindex="-1">Assistir no Threads {% include "externo.njk" %}</a>
+      </div>
+      <ul class="destaque-topicos">
+        {%- for t in boletim.topicos %}
+        <li>{{ t }}</li>
+        {%- endfor %}
+      </ul>
+    </div>
   </div>
 </section>
 
-<section class="secao secao-escura">
+<section class="secao" id="duvidas">
   <div class="moldura">
     <div class="secao-cabeca">
-      <h2>Tutoriais</h2>
-      <p>Passo a passo completos, do zero ao resultado.</p>
+      <h2>Dúvidas respondidas</h2>
+      <p>Perguntas reais de quem está começando, respondidas sem rodeio. Cada resposta diz o limite e o risco em voz alta.</p>
     </div>
-    {% set itens = collections.tutoriais %}
-    {% include "destaque.njk" %}
+    <ul class="cartoes" role="list">
+      {%- for post in posts.duvidas %}
+      {% include "cartao-post.njk" %}
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="secao secao-nevoa" id="explicacoes">
+  <div class="moldura">
+    <div class="secao-cabeca">
+      <h2>Explicações em fio</h2>
+      <p>Quando a resposta pede mais espaço, ela vira um fio.</p>
+    </div>
+    <ul class="cartoes cartoes-dois" role="list">
+      {%- for post in posts.fios %}
+      {% include "cartao-post.njk" %}
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="secao" id="quem">
+  <div class="moldura quem">
+    <img class="quem-foto" src="{{ '/img/tio-prompt.jpg' | url }}" alt="Tio Prompt: um boneco de pelúcia marrom, de óculos pretos e camisa branca com uma caneta no bolso." width="240" height="240" loading="lazy">
+    <div class="quem-texto">
+      <h2>Quem apresenta</h2>
+      <p>O Tio Prompt conduz o perfil. Atrás dele tem uma pessoa real: <a href="{{ site.autorUrl }}">{{ site.autor }}</a>.</p>
+      <p>O combinado com quem lê é uso prático, linguagem simples e pessoa real atrás da conta. Segurança e privacidade entram como critério em toda resposta.</p>
+      <p><a class="link-forte" href="{{ posts.apresentacao.url }}" rel="noopener">Ler a apresentação no Threads {% include "externo.njk" %}</a></p>
+    </div>
   </div>
 </section>
