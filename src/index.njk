@@ -74,6 +74,7 @@ corpo: inicio
           <img class="avatar avatar-pequeno" src="{{ '/img/tio-prompt.jpg' | url }}" alt="" width="28" height="28" loading="lazy">
           <div>{% for par in p.resposta %}<p>{{ par }}</p>{% endfor %}</div>
         </div>
+        {% if p.nota %}<p class="nota">{{ p.nota }} <a href="{{ p.notaUrl }}" rel="noopener">Ver na central de ajuda</a></p>{% endif %}
         {% if p.conversa %}
         <dl class="conversa">
           {%- for c in p.conversa %}

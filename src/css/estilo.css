@@ -271,6 +271,8 @@ a:hover { text-decoration-thickness: 2px; }
 .pergunta-resposta { display: flex; align-items: flex-start; gap: 0.75rem; margin: 0; }
 .pergunta-resposta p { margin: 0 0 0.6rem; }
 .pergunta-resposta p:last-child { margin-bottom: 0; }
+.nota { margin: 0; padding: 0.7rem 0.9rem; border-radius: 10px; background: color-mix(in srgb, var(--sol) 18%, transparent); color: var(--noite); font-size: 0.875rem; line-height: 1.5; }
+.nota a { font-weight: 600; }
 .conversa { margin: 0; padding: 0.9rem 1rem; border-radius: 10px; background: var(--nevoa); font-size: 0.9375rem; }
 .conversa dt { font-weight: 650; color: var(--noite); }
 .conversa dd { margin: 0.15rem 0 0.75rem; }

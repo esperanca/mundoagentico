@@ -37,6 +37,15 @@
     ]
   },
   {
+    "pergunta": "E esse tal de Muse? Considerações?",
+    "data": "2026-12-07",
+    "dataTexto": "07/12/2026",
+    "url": "https://www.threads.com/@mundoagentico/post/Dgp6K0Im2a1",
+    "resposta": [
+      "Estou achando interessante, e comparando todos os dias com o Hermes e o Dots. No meu perfil dou dicas de uso. O que você gostaria de fazer melhor?"
+    ]
+  },
+  {
     "pergunta": "Sou desenvolvedor e não vi muita utilidade no Muse. O que dá pra fazer de útil com ele?",
     "data": "2026-12-07",
     "dataTexto": "07/12/2026",
@@ -47,21 +56,12 @@
     ]
   },
   {
-    "pergunta": "E esse tal de Muse? Considerações?",
-    "data": "2026-12-07",
-    "dataTexto": "07/12/2026",
-    "url": "https://www.threads.com/@mundoagentico/post/Dgp6K0Im2a1",
-    "resposta": [
-      "Estou achando interessante, e comparando todos os dias com o Hermes e o Dots. No meu perfil dou dicas de uso. O que você gostaria de fazer melhor?"
-    ]
-  },
-  {
-    "pergunta": "O que o Muse faz que as outras IAs não fazem?",
+    "pergunta": "Conectei o Instagram ao Muse. O que dá pra fazer com ele sem desperdiçar tokens?",
     "data": "2026-12-06",
     "dataTexto": "06/12/2026",
-    "url": "https://www.threads.com/@mundoagentico/post/DgoHUj4G9L9",
+    "url": "https://www.threads.com/@mundoagentico/post/DgoT6Pqm0ui",
     "resposta": [
-      "A integração com o WhatsApp e a facilidade para criar conteúdo no Instagram e no Threads são bons diferenciais. A comparação mais justa seria com o Dots ou o Grokbot."
+      "Segue o fio com três coisas legais que você pode fazer com seu Muse e uma conta do Instagram conectada."
     ]
   },
   {
@@ -74,12 +74,23 @@
     ]
   },
   {
-    "pergunta": "Conectei o Instagram ao Muse. O que dá pra fazer com ele sem desperdiçar tokens?",
+    "pergunta": "O que o Muse faz que as outras IAs não fazem?",
     "data": "2026-12-06",
     "dataTexto": "06/12/2026",
-    "url": "https://www.threads.com/@mundoagentico/post/DgoT6Pqm0ui",
+    "url": "https://www.threads.com/@mundoagentico/post/DgoHUj4G9L9",
     "resposta": [
-      "Segue o fio com três coisas legais que você pode fazer com seu Muse e uma conta do Instagram conectada."
+      "A integração com o WhatsApp e a facilidade para criar conteúdo no Instagram e no Threads são bons diferenciais. A comparação mais justa seria com o Dots ou o Grokbot."
     ]
+  },
+  {
+    "pergunta": "Qual é o limite de tokens adicionais no Muse? Ouvi falar que é 30 bilhões.",
+    "data": "2026-12-06",
+    "dataTexto": "06/12/2026",
+    "url": "https://www.threads.com/@mundoagentico/post/Dgn3wENG6w5",
+    "resposta": [
+      "Você pode convidar até 20 pessoas, logo são vinte bilhões de tokens. O plano mais barato, o Power, te dá 500 milhões por semana."
+    ],
+    "nota": "Corrigido em 20/12/2026: a resposta no Threads dizia “por mês”. A central de ajuda da Meta lista 500 milhões de tokens por semana no plano Power.",
+    "notaUrl": "https://www.meta.com/pt-br/help/subscriptions/1021145227643680/"
   }
 ]
