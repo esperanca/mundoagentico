@@ -166,7 +166,7 @@ a:hover { text-decoration-thickness: 2px; }
 }
 
 .abertura-grade { display: grid; gap: 3rem; }
-.abertura h1 { font-size: var(--t-h1); line-height: 1.04; letter-spacing: -0.035em; font-weight: 660; margin: 1.5rem 0 1.25rem; max-width: 13em; }
+.abertura h1 { font-size: clamp(2.375rem, 1.5rem + 3.4vw, 3.625rem); line-height: 1.05; letter-spacing: -0.035em; font-weight: 660; margin: 1.5rem 0 1.25rem; max-width: 14em; }
 .chamada { font-size: 1.1875rem; line-height: 1.6; max-width: 32em; margin: 0 0 2rem; }
 
 /* a cena: uma dúvida respondida e o boletim da semana */
@@ -314,9 +314,6 @@ a:hover { text-decoration-thickness: 2px; }
 .artigo-cabeca .botao { margin-top: 0.5rem; }
 .artigo-cabeca:last-child { border-bottom: 0; margin-bottom: 0; }
 .botao-icone { gap: 0.45rem; }
-.topicos { list-style: none; margin: 0 0 1.25rem; padding: 0; display: grid; gap: 0.5rem; }
-.topicos li { display: flex; align-items: center; gap: 0.7rem; padding: 0.65rem 0.9rem; border-radius: 10px; background: var(--nevoa); box-shadow: inset 0 0 0 1px var(--linha); color: var(--noite); }
-.topicos li::before { content: ""; flex: none; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: linear-gradient(135deg, var(--agua), var(--ametista)); }
 
 /* ---------- Rodapé ---------- */
 .rodape { margin-top: 5rem; border-top: 1px solid var(--linha); font-size: 0.9375rem; color: var(--suave); }
