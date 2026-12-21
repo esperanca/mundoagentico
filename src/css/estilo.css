@@ -267,7 +267,16 @@ a:hover { text-decoration-thickness: 2px; }
   padding: 1.4rem 1.4rem 1.2rem; border-radius: var(--raio);
   background: var(--fundo); box-shadow: inset 0 0 0 1px var(--linha);
 }
+.pergunta { position: relative; transition: box-shadow 0.15s ease; }
+.pergunta:hover { box-shadow: inset 0 0 0 1px var(--linha), var(--sombra); }
+.pergunta:focus-within { box-shadow: inset 0 0 0 2px var(--anil); }
 .pergunta h3 { margin: 0; font-size: 1.25rem; line-height: 1.3; }
+.pergunta h3 a { color: inherit; text-decoration: none; }
+.pergunta h3 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--raio); }
+.pergunta h3 a:focus-visible { outline: none; }
+.pergunta-resposta p { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.pergunta-acao { font-weight: 600; color: var(--anil); }
+.pergunta:hover .pergunta-acao { text-decoration: underline; }
 .pergunta-resposta { display: flex; align-items: flex-start; gap: 0.75rem; margin: 0; }
 .pergunta-resposta p { margin: 0 0 0.6rem; }
 .pergunta-resposta p:last-child { margin-bottom: 0; }
@@ -323,6 +332,20 @@ a:hover { text-decoration-thickness: 2px; }
 .artigo-cabeca .botao { margin-top: 0.5rem; }
 .artigo-cabeca:last-child { border-bottom: 0; margin-bottom: 0; }
 .botao-icone { gap: 0.45rem; }
+
+/* página de pergunta */
+.resposta-completa { padding: 1.4rem 1.4rem 1.25rem; border-radius: var(--raio); background: var(--nevoa); box-shadow: inset 0 0 0 1px var(--linha); }
+.resposta-autor { display: flex; align-items: center; gap: 0.7rem; margin: 0 0 1rem; color: var(--suave); }
+.resposta-autor strong { color: var(--noite); font-weight: 650; }
+.resposta-completa .prosa p { font-size: 1.125rem; }
+.resposta-completa .nota { margin-top: 0.5rem; }
+.conversa-pagina { margin-top: 2.25rem; }
+.conversa-pagina h2 { font-size: 1.375rem; margin: 0 0 0.9rem; }
+.conversa-pagina .conversa { padding: 0; background: none; font-size: 1.0625rem; }
+.conversa-pagina .conversa dt { padding-top: 1rem; border-top: 1px solid var(--linha); }
+.conversa-pagina .conversa dt:first-child { padding-top: 0; border-top: 0; }
+.conversa-pagina .conversa dd { margin-bottom: 1rem; }
+.artigo-acao { margin: 2rem 0 0; }
 
 /* fio do Threads: um bloco por post */
 .prosa-fio ol { list-style: none; padding: 0; margin: 0 0 1.5rem; counter-reset: post; display: grid; gap: 0.75rem; }

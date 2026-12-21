@@ -24,7 +24,8 @@
         "pergunta": "Roda tudo local ou usa a nuvem pra alguma parte?",
         "resposta": "Uso nuvem também. O Hermes tem fallback models, cada agente pode usar um modelo específico… é bem customizável."
       }
-    ]
+    ],
+    "slug": "o-hermes-e-bom-mesmo"
   },
   {
     "pergunta": "Faz sentido usar um agente pra tarefas que um assistente de IA generativa já faz?",
@@ -34,7 +35,9 @@
     "resposta": [
       "Depende, né? Acho que aqui a diferença é tempo. Um assistente faz até melhor quando é uma tarefa em que você dá o comando e espera o final (um vídeo, por exemplo).",
       "Mas, se for algo como um objetivo (por exemplo, quero ir para a Bahia no Carnaval), ele vai ser mais útil, porque mantém a informação consistente, te lembra de continuar ou responder coisas e pode agir em seu nome (passagem, reservas)."
-    ]
+    ],
+    "slug": "agente-ou-assistente",
+    "contexto": "Muita gente está compartilhando prompts pro Muse, como se ele fosse um assistente comum. Mas ele não foi feito pra atuar como agente?"
   },
   {
     "pergunta": "E esse tal de Muse? Considerações?",
@@ -43,7 +46,8 @@
     "url": "https://www.threads.com/@mundoagentico/post/Dgp6K0Im2a1",
     "resposta": [
       "Estou achando interessante, e comparando todos os dias com o Hermes e o Dots. No meu perfil dou dicas de uso. O que você gostaria de fazer melhor?"
-    ]
+    ],
+    "slug": "esse-tal-de-muse"
   },
   {
     "pergunta": "Sou desenvolvedor e não vi muita utilidade no Muse. O que dá pra fazer de útil com ele?",
@@ -53,7 +57,9 @@
     "resposta": [
       "Como você é desenvolvedor, nada do que você faz no GPT, no Gemini ou no Claude vai ser melhor. Mas ele ganha (e muito) em uma coisa: te dar acesso às informações do Instagram e do Threads, o que cola com seu trabalho em marketing.",
       "Talvez a pergunta para você seja: em que você gostaria de ganhar tempo e não conseguiu com as ferramentas que usa hoje?"
-    ]
+    ],
+    "slug": "o-que-fazer-de-util-com-o-muse",
+    "contexto": "Testei o Muse por alguns dias e não vi muita utilidade. Muita gente diz que ele é incrível, mas pouca gente mostra o que faz com ele."
   },
   {
     "pergunta": "Conectei o Instagram ao Muse. O que dá pra fazer com ele sem desperdiçar tokens?",
@@ -62,7 +68,8 @@
     "url": "https://www.threads.com/@mundoagentico/post/DgoT6Pqm0ui",
     "resposta": [
       "Segue o fio com três coisas legais que você pode fazer com seu Muse e uma conta do Instagram conectada."
-    ]
+    ],
+    "slug": "muse-com-instagram"
   },
   {
     "pergunta": "Como faz pra resgatar os tokens?",
@@ -71,7 +78,8 @@
     "url": "https://www.threads.com/@mundoagentico/post/DgoRWL-m7lj",
     "resposta": [
       "Você vai em Configurações > Resgatar código."
-    ]
+    ],
+    "slug": "como-resgatar-tokens"
   },
   {
     "pergunta": "O que o Muse faz que as outras IAs não fazem?",
@@ -80,7 +88,9 @@
     "url": "https://www.threads.com/@mundoagentico/post/DgoHUj4G9L9",
     "resposta": [
       "A integração com o WhatsApp e a facilidade para criar conteúdo no Instagram e no Threads são bons diferenciais. A comparação mais justa seria com o Dots ou o Grokbot."
-    ]
+    ],
+    "slug": "o-que-o-muse-faz-de-diferente",
+    "contexto": "Pergunta sincera: não vejo sentido em migrar pra ele."
   },
   {
     "pergunta": "Qual é o limite de tokens adicionais no Muse? Ouvi falar que é 30 bilhões.",
@@ -91,6 +101,7 @@
       "Você pode convidar até 20 pessoas, logo são vinte bilhões de tokens. O plano mais barato, o Power, te dá 500 milhões por semana."
     ],
     "nota": "Corrigido em 20/12/2026: a resposta no Threads dizia “por mês”. A central de ajuda da Meta lista 500 milhões de tokens por semana no plano Power.",
-    "notaUrl": "https://www.meta.com/pt-br/help/subscriptions/1021145227643680/"
+    "notaUrl": "https://www.meta.com/pt-br/help/subscriptions/1021145227643680/",
+    "slug": "limite-de-tokens-adicionais"
   }
 ]

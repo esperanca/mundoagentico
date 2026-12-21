@@ -1,0 +1,43 @@
+---
+layout: base.njk
+pagination:
+  data: perguntas
+  size: 1
+  alias: p
+permalink: "/perguntas/{{ p.slug }}/"
+eleventyComputed:
+  title: "{{ p.pergunta }}"
+  resumo: "{{ p.resposta | first }}"
+---
+<article class="artigo">
+  <header class="artigo-cabeca">
+    <p class="artigo-meta"><span class="selo selo-tipo">Pergunta</span><time datetime="{{ p.data }}">{{ p.dataTexto }}</time></p>
+    <h1>{{ p.pergunta }}</h1>
+    {% if p.contexto %}<p class="linha-fina">{{ p.contexto }}</p>{% endif %}
+  </header>
+
+  <div class="resposta-completa">
+    <p class="resposta-autor"><img class="avatar" src="{{ '/img/tio-prompt.jpg' | url }}" alt="" width="40" height="40"><span><strong>Tio Prompt</strong> responde</span></p>
+    <div class="prosa">
+      {%- for par in p.resposta %}
+      <p>{{ par }}</p>
+      {%- endfor %}
+    </div>
+    {% if p.nota %}<p class="nota">{{ p.nota }} <a href="{{ p.notaUrl }}" rel="noopener">Ver na central de ajuda</a></p>{% endif %}
+  </div>
+
+  {% if p.conversa %}
+  <section class="conversa-pagina" aria-labelledby="titulo-conversa">
+    <h2 id="titulo-conversa">A conversa continuou</h2>
+    <dl class="conversa">
+      {%- for c in p.conversa %}
+      <dt>{{ c.pergunta }}</dt>
+      <dd>{{ c.resposta }}</dd>
+      {%- endfor %}
+    </dl>
+  </section>
+  {% endif %}
+
+  <p class="artigo-acao"><a class="botao botao-cheio botao-icone" href="{{ p.url }}" rel="noopener">Ver no Threads {% include "externo.njk" %}</a></p>
+</article>
+<p class="voltar"><a href="{{ '/' | url }}#perguntas">Ver todas as perguntas</a></p>
